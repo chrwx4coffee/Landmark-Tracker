@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+processed_data/
+eltakip.db
+*.pyc
+*.task
